@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuraGoods — Modern Everyday Tech &amp; Lifestyle</title>
+  <meta
+    name="description"
+    content="Shop AuraGoods for thoughtfully designed wireless audio, wearables, and everyday tech accessories."
+  />
+
+  <!-- Google Font for clean, modern typography (falls back gracefully if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External CSS file inside the css/ folder -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Strip -->
+  <div class="announcement-bar">
+    <p>Free express shipping on orders over $75 &bull; 30-day easy returns</p>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container navbar">
+      <!-- Brand Logo -->
+      <a href="#home" class="logo">Aura<span>Goods</span></a>
+
+      <!-- Navigation Links (collapses into mobile menu on small screens) -->
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#shop" class="nav-link">Shop</a>
+        <a href="#features" class="nav-link">Why Us</a>
+        <a href="#footer" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Right-side Actions: Cart Button & Mobile Hamburger -->
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="cart-btn"
+          id="cartToggleBtn"
+          aria-label="Open shopping cart"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggleBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Banner Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">New Collection 2026</span>
+          <h1>Thoughtful Tech for Everyday Living</h1>
+          <p>
+            Discover minimalist wireless audio, smart wearables, and carry
+            essentials engineered for comfort, clarity, and daily focus.
+          </p>
+          <div class="hero-buttons">
+            <a href="#shop" class="btn btn-primary">Shop Collection</a>
+            <a href="#features" class="btn btn-secondary">Why AuraGoods</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="assets/images/hero-banner.jpg"
+            alt="AuraGoods wireless headphones, smartwatch, and everyday accessories on a studio desk"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Benefits Strip -->
+    <section class="features" id="features" aria-label="Store benefits">
+      <div class="container features-grid">
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="1" y="3" width="15" height="13"></rect>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+          </div>
+          <div>
+            <h3>Fast Free Shipping</h3>
+            <p>Complimentary express delivery on every order over $75.</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <div>
+            <h3>2-Year Warranty</h3>
+            <p>Every device is backed by reliable coverage and direct support.</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="1 4 1 10 7 10"></polyline>
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+            </svg>
+          </div>
+          <div>
+            <h3>30-Day Returns</h3>
+            <p>Try it at home risk-free with simple, no-hassle returns.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="shop-section" id="shop">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Featured Products</h2>
+            <p>Clean design meets everyday performance.</p>
+          </div>
+
+          <!-- Category Filter Buttons -->
+          <div class="filter-bar" id="filterBar" role="group" aria-label="Filter products by category">
+            <button type="button" class="filter-btn active" data-category="All">All</button>
+            <button type="button" class="filter-btn" data-category="Audio">Audio</button>
+            <button type="button" class="filter-btn" data-category="Wearables">Wearables</button>
+            <button type="button" class="filter-btn" data-category="Accessories">Accessories</button>
+          </div>
+        </div>
+
+        <!-- JavaScript automatically inserts product cards inside this grid -->
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">Aura<span>Goods</span></a>
+        <p>
+          Minimalist hardware and everyday essentials designed to make your
+          workspace and commute effortless.
+        </p>
+      </div>
+
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#shop">All Products</a></li>
+          <li><a href="#shop">Audio Gear</a></li>
+          <li><a href="#shop">Wearables</a></li>
+          <li><a href="#shop">Accessories</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#features">Shipping &amp; Delivery</a></li>
+          <li><a href="#features">Warranty Policy</a></li>
+          <li><a href="#features">30-Day Returns</a></li>
+          <li><a href="mailto:support@auragoods.example">support@auragoods.example</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 AuraGoods. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Dark Backdrop behind the Slide-Out Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+
+  <!-- Slide-Out Shopping Cart Drawer -->
+  <aside
+    class="cart-drawer"
+    id="cartDrawer"
+    aria-label="Shopping cart"
+    aria-hidden="true"
+  >
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button
+        type="button"
+        class="close-cart-btn"
+        id="closeCartBtn"
+        aria-label="Close shopping cart"
+      >
+        &times;
+      </button>
+    </div>
+
+    <!-- Cart items will be injected here by JavaScript -->
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0.00</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button type="button" class="btn btn-secondary" id="clearCartBtn">
+          Clear Cart
+        </button>
+        <button type="button" class="btn btn-primary" id="checkoutBtn">
+          Checkout
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification for Add to Cart Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Load product data first, then main application logic -->
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
