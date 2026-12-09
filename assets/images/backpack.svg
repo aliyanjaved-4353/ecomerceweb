@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6f6f8" />
+      <stop offset="100%" stop-color="#ededf0" />
+    </linearGradient>
+    <linearGradient id="packBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#474d57" />
+      <stop offset="55%" stop-color="#353a42" />
+      <stop offset="100%" stop-color="#252930" />
+    </linearGradient>
+    <linearGradient id="packPocket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3e444e" />
+      <stop offset="100%" stop-color="#292d34" />
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.22" />
+      <stop offset="70%" stop-color="#000000" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Studio Background -->
+  <rect width="600" height="600" fill="url(#bgGrad)" />
+
+  <!-- Soft Studio Shadow -->
+  <ellipse cx="300" cy="492" rx="140" ry="22" fill="url(#floorShadow)" />
+
+  <!-- Top Carry Handle -->
+  <path
+    d="M258 128 C258 96, 342 96, 342 128"
+    fill="none"
+    stroke="#252930"
+    stroke-width="18"
+    stroke-linecap="round"
+  />
+  <path
+    d="M262 126 C262 103, 338 103, 338 126"
+    fill="none"
+    stroke="#3f454f"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+
+  <!-- Side Strap Accents -->
+  <path d="M192 225 C166 260, 166 365, 192 435" fill="none" stroke="#22262c" stroke-width="14" stroke-linecap="round" />
+  <path d="M408 225 C434 260, 434 365, 408 435" fill="none" stroke="#22262c" stroke-width="14" stroke-linecap="round" />
+
+  <!-- Main Backpack Shell -->
+  <rect
+    x="184"
+    y="124"
+    width="232"
+    height="356"
+    rx="48"
+    fill="url(#packBody)"
+  />
+
+  <!-- Subtle Upper Flap / Seam Line -->
+  <path
+    d="M190 218 Q300 236 410 218"
+    fill="none"
+    stroke="#1d2026"
+    stroke-width="3"
+    opacity="0.7"
+  />
+  <path
+    d="M192 221 Q300 239 408 221"
+    fill="none"
+    stroke="#5c6370"
+    stroke-width="1.5"
+    opacity="0.4"
+  />
+
+  <!-- Front Minimalist Tech Pocket -->
+  <rect
+    x="206"
+    y="264"
+    width="188"
+    height="184"
+    rx="26"
+    fill="url(#packPocket)"
+    stroke="#20242a"
+    stroke-width="2"
+  />
+
+  <!-- Waterproof Zipper Track & Puller -->
+  <line x1="224" y1="286" x2="376" y2="286" stroke="#181b20" stroke-width="5" stroke-linecap="round" />
+  <rect x="336" y="281" width="14" height="10" rx="2" fill="#9ca3af" />
+  <rect x="341" y="289" width="5" height="16" rx="2" fill="#6b7280" />
+
+  <!-- Subtle Minimalist Metal Tag -->
+  <rect x="282" y="176" width="36" height="10" rx="4" fill="#9ca3af" opacity="0.75" />
+</svg>
